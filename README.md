@@ -1,5 +1,3 @@
-
-
 # Rise Of Baihu
 Jeu de 3ème et dernière année à Objectif 3D, réalisé en collaboration entre les campus de Montpellier et d'Angoulême.
 Jeu d’aventure et de parcours nerveux à la troisième personne, développé sur Unreal Engine 5.
@@ -11,6 +9,9 @@ Jouable clavier souris ou manette
 -  Moteur: Unreal Engine 5.6.1 (C++ et Blueprint)
 Le joueur contrôle Baihu, le tigre blanc, bête divine gardienne de l’ouest dans la mythologie chinoise.  
 Le joueur doit apprendre à contrôler tout autant les mouvements du tigre que les différents éléments et spécificités de la map pour mener à bien son épreuve, pourchasser et attraper toutes ses cibles.
+
+[▶ Watch the demo](https://youtu.be/SaooB-a-Br0)
+[![presentation](https://img.youtube.com/vi/SaooB-a-Br0/maxresdefault.jpg)](https://youtu.be/SaooB-a-Br0)
 
 ## Équipe
 - 17 Graphistes  
