@@ -1,9 +1,9 @@
+
+
 # Rise Of Baihu
 Jeu de 3ème et dernière année à Objectif 3D, réalisé en collaboration entre les campus de Montpellier et d'Angoulême.
 Jeu d’aventure et de parcours nerveux à la troisième personne, développé sur Unreal Engine 5.
 Jouable clavier souris ou manette
-
-Vidéo de gameplay disponible en attendant
 
 ## Présentation rapide
 -  Genre: aventure,parcours
